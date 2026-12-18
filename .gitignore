@@ -1,0 +1,26 @@
+# Unreal-generated files
+**/Binaries/
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+
+# IDE and machine-local configuration
+.vs/
+.vscode/
+.idea/
+.codex/
+.cursor/
+.gemini/
+.mcp.json
+
+# Optional engine localization-provider examples; not needed by the game
+/Build/Scripts/Automation/Localization/CrowdinLocalizationProvider_Sample.cs
+/Build/Scripts/Automation/Localization/XLocLocalizationProvider_Sample.cs
+
+# Generated IDE and build files
+*.sln
+*.suo
+*.user
+*.log
+*.VC.db
+*.VC.VC.opendb
